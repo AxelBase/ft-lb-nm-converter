@@ -1,0 +1,70 @@
+:root {
+    --brand-chestnut: #633A34;
+    --brand-chestnut-hover: #7d4b44;
+    --brand-chestnut-light: #fdf8f7;
+    --brand-chestnut-soft: rgba(99, 58, 52, 0.1);
+    --transition-smooth: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+}
+
+body {
+    background-color: #fcfaf9;
+    color: #333;
+    font-family: 'Poppins', sans-serif;
+    overflow-x: hidden;
+}
+
+/* Bubbly UI Elements */
+.bubbly-card {
+    background: white;
+    border-radius: 30px;
+    border: none;
+    box-shadow: 0 15px 35px rgba(99, 58, 52, 0.08);
+    transition: var(--transition-smooth);
+}
+
+.bubbly-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 20px 45px rgba(99, 58, 52, 0.12);
+}
+
+.swap-circle {
+    width: 50px;
+    height: 50px;
+    background: var(--brand-chestnut);
+    color: white;
+    border-radius: 50%;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+    font-size: 1.2rem;
+    box-shadow: 0 4px 15px rgba(99, 58, 52, 0.3);
+    transition: var(--transition-smooth);
+    cursor: pointer;
+}
+
+.swap-circle:hover {
+    transform: rotate(180deg) scale(1.1);
+}
+
+.info-box {
+    background: var(--brand-chestnut-light);
+    padding: 15px 25px;
+    border-radius: 20px;
+    color: var(--brand-chestnut);
+    font-weight: 500;
+    font-size: 0.9rem;
+    border: 1px solid var(--brand-chestnut-soft);
+}
+
+/* Custom Scrollbar for a fancy look */
+::-webkit-scrollbar {
+    width: 8px;
+}
+::-webkit-scrollbar-track {
+    background: #f1f1f1;
+}
+::-webkit-scrollbar-thumb {
+    background: var(--brand-chestnut);
+    border-radius: 10px;
+}
